@@ -1,3 +1,3 @@
 Welcome to the NNTile wiki!
 
-1. [List of use scenarios](Scenarios)
+1. [List of NNTile use scenarios](List of scenarios)
